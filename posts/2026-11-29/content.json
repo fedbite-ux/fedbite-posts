@@ -1,0 +1,10 @@
+{
+ "out": "posts/2026-11-29/slides",
+ "slides": [
+  {"type":"cover","headline":["A $5.9 Billion","Bank Failed Friday.","Depositors Kept","Their Money."],"highlight_line":1,"size":98,"subtitle":"Bank Failure Explained","brand":true},
+  {"type":"highlight","title":"What Happened","big":"Nov 27","body":"Regulators closed United Fidelity Bank of Evansville, Indiana. First Citizens Bank is taking over its deposits and assets, and 22 branches reopen under the new name."},
+  {"type":"chart","title":"The Numbers","subtitle":"United Fidelity, $ billions (as of Sept 30)","bars":[{"label":"Assets","value":5.9,"text":"$5.9B"},{"label":"Deposits","value":5.4,"text":"$5.4B"},{"label":"Fund cost","value":1.83,"forecast":true,"text":"$1.83B"}],"max":7,"body":"The FDIC estimates the failure will cost its Deposit Insurance Fund $1.83 billion."},
+  {"type":"highlight","title":"Why It Matters","big":"$250,000","body":"Deposits are insured up to this amount per depositor, per bank, per ownership category. It is the biggest US bank failure since April 2024."},
+  {"type":"list","title":"What to Watch Next","items":["Dec 4: November jobs report","Dec 9: Fed rate decision","Fridays: FDIC failed bank list"],"brand":true}
+ ]
+}

@@ -168,3 +168,8 @@
 - Record-streak framing ("best week since 2022") leads CNBC and Yahoo Finance recaps; the superlative plus a time anchor is the hook.
 - Rally-versus-risk contrast (stocks surge while yields and rate-hike expectations stay high) keeps recurring after volatile weeks.
 - Calm, attributed tone with dated figures; CNBC front page and Yahoo Finance only, no engagement data visible. Style only, not facts.
+
+## 2026-11-29
+- Financial-system-stress stories (bank seizure, crypto token collapse) lead CNBC trending alongside Iran war and oil; the "biggest since 2024" anchor is the hook.
+- Reassurance-versus-risk contrast (a failure, yet customers keep access) frames consequence for everyday readers.
+- Calm, attributed tone with dated figures; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
