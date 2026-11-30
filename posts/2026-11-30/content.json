@@ -1,0 +1,69 @@
+{
+ "out": "posts/2026-11-30/slides",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": [
+    "5 Things That",
+    "Could Move Markets",
+    "This Week",
+    "and Next"
+   ],
+   "highlight_line": 1,
+   "size": 98,
+   "subtitle": "FedBite Week Ahead",
+   "brand": true
+  },
+  {
+   "type": "highlight",
+   "title": "The Backdrop",
+   "big": "Dec 8-9",
+   "body": "The Federal Reserve meets next week, and markets widely expect a rate hike. This week's data and Washington headlines set the tone before that decision."
+  },
+  {
+   "type": "chart",
+   "title": "Key Dates",
+   "subtitle": "Days from Nov 30 to each event",
+   "bars": [
+    {
+     "label": "Jobs",
+     "value": 4,
+     "text": "Dec 4"
+    },
+    {
+     "label": "Fed",
+     "value": 9,
+     "text": "Dec 9"
+    },
+    {
+     "label": "CPI",
+     "value": 10,
+     "text": "Dec 10"
+    },
+    {
+     "label": "Funding",
+     "value": 11,
+     "text": "Dec 11"
+    }
+   ],
+   "max": 12,
+   "body": "Jobs data comes first. CPI and the funding deadline follow the Fed."
+  },
+  {
+   "type": "highlight",
+   "title": "Why It Matters",
+   "big": "165,000",
+   "body": "Jobs added in October, with unemployment at 4.1%. The November report is the last major labor reading before the Fed meets."
+  },
+  {
+   "type": "list",
+   "title": "Save This Checklist",
+   "items": [
+    "Dec 1: JOLTS job openings",
+    "Dec 4: November jobs report",
+    "Dec 9 Fed, Dec 10 CPI, Dec 11 funding"
+   ],
+   "brand": true
+  }
+ ]
+}

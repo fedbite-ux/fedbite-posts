@@ -173,3 +173,8 @@
 - Financial-system-stress stories (bank seizure, crypto token collapse) lead CNBC trending alongside Iran war and oil; the "biggest since 2024" anchor is the hook.
 - Reassurance-versus-risk contrast (a failure, yet customers keep access) frames consequence for everyday readers.
 - Calm, attributed tone with dated figures; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-11-30
+- Rate-hike-versus-data framing (jobs report, Fed hike, shutdown deadline) leads finance previews; the sequence of dated catalysts is the hook.
+- "Good news may be bad news" contrast keeps recurring when the Fed is expected to hike.
+- Calm, dated, checklist-style tone fits a Monday preview; no engagement data visible. Style only, not facts.
