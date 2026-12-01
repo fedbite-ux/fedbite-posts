@@ -1,0 +1,10 @@
+{
+ "out": "posts/2026-12-01/slides",
+ "slides": [
+  {"type":"cover","headline":["Stocks Jumped","5.6% in a Week.","November Still","Lost 3.1%."],"highlight_line":3,"size":98,"subtitle":"FedBite Market Wrap","brand":true},
+  {"type":"highlight","title":"What Happened","big":"-3.1%","body":"The S&P 500 fell 3.1% in November, its third straight monthly loss. It still rose 0.65% on Monday, Nov 30, to close at 7,344.73, after gaining 5.6% the week before."},
+  {"type":"chart","title":"November Scorecard","subtitle":"Monthly change in November 2026, %","bars":[{"label":"S&P 500","value":3.1,"text":"-3.1%"},{"label":"Nasdaq","value":3.8,"text":"-3.8%"},{"label":"Dow","value":1.8,"text":"-1.8%"}],"max":4.5,"body":"Nov 30 closes: Nasdaq 24,479.21 (+1.45% on the day), Dow 50,823.73 (+0.10%)."},
+  {"type":"highlight","title":"Why It Matters","big":"4.95%","body":"The 10-year Treasury yield was about 4.95% on Nov 30. Markets expect a quarter-point Fed hike on Dec 9, and higher rates can weigh on stock prices. Friday's jobs report may shift that bet."},
+  {"type":"list","title":"What to Watch Next","items":["Dec 1: JOLTS job openings report","Dec 4: November jobs report","Dec 8 to 9: Fed decision"],"brand":true}
+ ]
+}

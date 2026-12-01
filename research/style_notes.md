@@ -178,3 +178,8 @@
 - Rate-hike-versus-data framing (jobs report, Fed hike, shutdown deadline) leads finance previews; the sequence of dated catalysts is the hook.
 - "Good news may be bad news" contrast keeps recurring when the Fed is expected to hike.
 - Calm, dated, checklist-style tone fits a Monday preview; no engagement data visible. Style only, not facts.
+
+## 2026-12-01
+- Month-end scorecard framing (third straight monthly loss, correction, then a sharp rebound) leads CNBC and Yahoo Finance; the contrast between a strong week and a losing month is the hook.
+- AI-trade swings (Nvidia, Alphabet, Deutsche Bank warning signs) sit beside Fed-hike expectations; readers get the "so what for rates" angle.
+- Calm, dated, number-led tone ahead of jobs data; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
