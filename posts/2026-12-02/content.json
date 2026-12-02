@@ -1,0 +1,10 @@
+{
+ "out": "posts/2026-12-02/slides",
+ "slides": [
+  {"type":"cover","headline":["Warren Buffett","Died at 96.","Berkshire Held","$357B in Cash."],"highlight_line":3,"size":98,"subtitle":"FedBite Breaking","brand":true},
+  {"type":"highlight","title":"What Happened","big":"96","body":"Berkshire Hathaway announced on Tuesday, Dec 1, that Warren Buffett died at age 96. Greg Abel has been CEO since Jan 1, 2026, and Howard Buffett became chairman in September."},
+  {"type":"chart","title":"Buffett vs the Market","subtitle":"Approx. annual gain, 1965 to 2025, %","bars":[{"label":"Berkshire","value":19,"text":"about 19%"},{"label":"S&P 500","value":10,"text":"about 10%"}],"max":22,"body":"S&P 500 figure includes reinvested dividends. Rounded figures from published reports."},
+  {"type":"photo","title":"Why It Matters","photo":"photo.jpg","body":"The handover was planned. Berkshire held $356.9B in cash and equivalents at Sep 30 and bought back $9.6B of stock in Q3. Yields are high: the 10-year hit about 5.06%."},
+  {"type":"list","title":"What to Watch Next","items":["Dec 4: November jobs report","Dec 8 to 9: Fed rate decision","Next annual meeting: Berkshire tribute"],"brand":true}
+ ]
+}
