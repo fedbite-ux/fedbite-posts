@@ -183,3 +183,8 @@
 - Month-end scorecard framing (third straight monthly loss, correction, then a sharp rebound) leads CNBC and Yahoo Finance; the contrast between a strong week and a losing month is the hook.
 - AI-trade swings (Nvidia, Alphabet, Deutsche Bank warning signs) sit beside Fed-hike expectations; readers get the "so what for rates" angle.
 - Calm, dated, number-led tone ahead of jobs data; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-02
+- A landmark-figure obituary (Buffett) leads Yahoo Finance and CNBC; the "legacy plus what it means for the money" angle is the hook.
+- Treasury yield back above 5% and AI-chip rebound sit beside Fed-hike expectations; consequence framing beats raw prints.
+- Calm, respectful, dated tone with attributed figures; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
