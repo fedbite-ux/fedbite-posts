@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-03",
+ "followers_count": 1955,
+ "media_count": 101,
+ "note": "last 15 posts all 0 likes/0 comments at query time; only the 5 newest listed",
+ "recent_posts": [
+  {
+   "timestamp": "2026-12-03T01:17:45+0000",
+   "permalink": "https://www.instagram.com/p/Dgd7jHjDQjo/",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-02T02:03:29+0000",
+   "permalink": "https://www.instagram.com/reel/Dgbb8nBBZ7p/",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-02T01:18:16+0000",
+   "permalink": "https://www.instagram.com/p/DgbWzzWjY6M/",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-01T02:03:26+0000",
+   "permalink": "https://www.instagram.com/reel/DgY3JFNg98G/",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-01T01:16:35+0000",
+   "permalink": "https://www.instagram.com/p/DgYx1YHG4yM/",
+   "like_count": 0,
+   "comments_count": 0
+  }
+ ]
+}
