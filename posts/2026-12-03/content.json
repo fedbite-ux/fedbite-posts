@@ -1,0 +1,10 @@
+{
+ "out": "posts/2026-12-03/slides",
+ "slides": [
+  {"type":"cover","headline":["Seven Straight","Dow Gains.","Chip Stocks","Fell Anyway."],"highlight_line":2,"size":98,"subtitle":"FedBite Breaking","brand":true},
+  {"type":"highlight","title":"What Happened","big":"7 days","body":"On Wednesday, Dec 2, the Dow rose about 0.6%, its seventh straight gain and longest streak since May 2025. The S&P 500 finished about flat and the Nasdaq fell as Nvidia and other chip stocks dropped."},
+  {"type":"highlight","title":"Money Rotated Out of Tech","big":"Tech last","body":"Health care led S&P 500 sectors and tech was the weakest. Amgen and UnitedHealth lifted the Dow. Nvidia fell ahead of CEO Jensen Huang's Senate hearing on chip exports to China on Thursday."},
+  {"type":"photo","title":"Why It Matters","photo":"photo.jpg","body":"A rising Dow can hide weakness in AI stocks, which weigh heavily in the Nasdaq. Traders also price about a 90% chance of a quarter-point Fed hike on Dec 9, which can pressure high-priced tech."},
+  {"type":"list","title":"What to Watch Next","items":["Dec 3: Huang at Senate Banking hearing","Dec 4: November jobs report, 8:30 a.m. ET","Dec 9: Fed rate decision"],"brand":true}
+ ]
+}

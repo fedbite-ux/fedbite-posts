@@ -188,3 +188,8 @@
 - A landmark-figure obituary (Buffett) leads Yahoo Finance and CNBC; the "legacy plus what it means for the money" angle is the hook.
 - Treasury yield back above 5% and AI-chip rebound sit beside Fed-hike expectations; consequence framing beats raw prints.
 - Calm, respectful, dated tone with attributed figures; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-03
+- Contrast framing (Dow streak versus chip selloff) leads CNBC and Yahoo Finance market wraps; the "headline index hides a weaker group" angle is the hook.
+- Washington scrutiny of AI/chip names sits beside Fed-hike odds; consequence framing beats raw prints.
+- Calm, dated, number-led tone; CNBC and Yahoo Finance only, no engagement data visible. Style only, not facts.
