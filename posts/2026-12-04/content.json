@@ -1,0 +1,10 @@
+{
+ "out": "posts/2026-12-04/slides",
+ "slides": [
+  {"type":"cover","headline":["Stocks Rose.","Bitcoin Fell","Below $51,000.","Same Week."],"highlight_line":2,"size":98,"subtitle":"FedBite Week in Review","brand":true},
+  {"type":"highlight","title":"Story 1: Bitcoin Slid","big":"$51K","body":"On Thursday, Dec 3, bitcoin fell sharply and briefly dipped below $51,000, its lowest since August 2024. Outlets tied it to warnings about encryption and quantum computing."},
+  {"type":"chart","title":"Story 2: Stocks Edged Up","subtitle":"Change from Nov 27 to Dec 3 close, %","bars":[{"label":"Nasdaq","value":2.7},{"label":"S&P 500","value":1.5},{"label":"Dow","value":0.8}],"max":4,"body":"Dec 3 close: Dow 51,156.87, S&P 500 7,405.98, Nasdaq 24,773.02. The Dow's 7-day streak ended."},
+  {"type":"highlight","title":"Number of the Week","big":"7.74M","body":"US job openings in October, the highest level since May 2024, according to the BLS JOLTS report on Dec 1. Strong demand for workers keeps Fed rate-hike talk alive."},
+  {"type":"list","title":"What to Watch Next","items":["Dec 4: Jobs report (8:30 ET)","Dec 9: Fed rate decision","Dec 10: CPI inflation data"],"brand":true}
+ ]
+}

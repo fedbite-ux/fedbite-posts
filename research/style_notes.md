@@ -193,3 +193,8 @@
 - Contrast framing (Dow streak versus chip selloff) leads CNBC and Yahoo Finance market wraps; the "headline index hides a weaker group" angle is the hook.
 - Washington scrutiny of AI/chip names sits beside Fed-hike odds; consequence framing beats raw prints.
 - Calm, dated, number-led tone; CNBC and Yahoo Finance only, no engagement data visible. Style only, not facts.
+
+## 2026-12-04
+- Contrast framing (stocks up while bitcoin crashes) leads Yahoo Finance and CNBC wraps; the "two markets, one week" angle is the hook.
+- Quantum/encryption fears and AI-chip scrutiny sit beside Fed-hike expectations and the jobs report; consequence framing beats raw prints.
+- Calm, dated, number-led tone ahead of jobs data; search-result headlines only, no engagement data visible. Style only, not facts.
