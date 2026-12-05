@@ -1,0 +1,65 @@
+{
+ "out": "posts/2026-12-05/slides",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": [
+    "The US Lost",
+    "6,000 Jobs.",
+    "A Fed Hike",
+    "Is Still Likely."
+   ],
+   "highlight_line": 1,
+   "size": 98,
+   "subtitle": "FedBite Jobs Report",
+   "brand": true
+  },
+  {
+   "type": "highlight",
+   "title": "What Happened",
+   "big": "-6,000",
+   "body": "The BLS said US payrolls shrank in November. Economists had expected a gain of about 86,000. Unemployment slipped to 4.0% from 4.1%."
+  },
+  {
+   "type": "chart",
+   "title": "Monthly Job Gains",
+   "subtitle": "Thousands of jobs, BLS data",
+   "bars": [
+    {
+     "label": "Sep (rev.)",
+     "value": 3,
+     "text": "+3K"
+    },
+    {
+     "label": "Oct (rev.)",
+     "value": 144,
+     "text": "+144K"
+    },
+    {
+     "label": "Nov expected",
+     "value": 86,
+     "forecast": true,
+     "text": "+86K"
+    }
+   ],
+   "max": 160,
+   "body": "Actual November: -6,000. September and October were revised down by 78,000 combined."
+  },
+  {
+   "type": "photo",
+   "title": "Why It Matters",
+   "photo": "photo.jpg",
+   "body": "Wages rose 3.0% over 12 months, slower than inflation. The Fed still faces a 3.8% PCE inflation rate, so a rate hike remains in focus."
+  },
+  {
+   "type": "list",
+   "title": "What to Watch Next",
+   "items": [
+    "Dec 8 to 9: Fed meeting",
+    "Dec 9: Rate decision, hike odds 91.5%",
+    "Dec 10: CPI inflation data"
+   ],
+   "brand": true
+  }
+ ]
+}

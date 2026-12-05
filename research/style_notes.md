@@ -198,3 +198,8 @@
 - Contrast framing (stocks up while bitcoin crashes) leads Yahoo Finance and CNBC wraps; the "two markets, one week" angle is the hook.
 - Quantum/encryption fears and AI-chip scrutiny sit beside Fed-hike expectations and the jobs report; consequence framing beats raw prints.
 - Calm, dated, number-led tone ahead of jobs data; search-result headlines only, no engagement data visible. Style only, not facts.
+
+## 2026-12-05
+- Surprise-versus-forecast framing (jobs fell when a gain was expected) leads ABC News and NBC coverage; the "weak data, Fed hikes anyway" tension is the hook.
+- Wages trailing inflation and Fed-hike odds sit beside AI/chip volatility; consequence framing beats raw prints.
+- Calm, dated, number-led tone ahead of the Fed meeting; search-result headlines only, no engagement data visible. Style only, not facts.
