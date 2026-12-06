@@ -203,3 +203,8 @@
 - Surprise-versus-forecast framing (jobs fell when a gain was expected) leads ABC News and NBC coverage; the "weak data, Fed hikes anyway" tension is the hook.
 - Wages trailing inflation and Fed-hike odds sit beside AI/chip volatility; consequence framing beats raw prints.
 - Calm, dated, number-led tone ahead of the Fed meeting; search-result headlines only, no engagement data visible. Style only, not facts.
+
+## 2026-12-06
+- Fed-meeting preview framing (hike expected, size debated) leads finance front pages alongside AI-chip and bitcoin selloff stories; the "what is priced in vs unknown" tension is the hook.
+- Nvidia/Huang scrutiny, bitcoin slide and gold jump sit beside Fed expectations; consequence framing beats raw prints.
+- Calm, dated, number-led tone before a major decision; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.

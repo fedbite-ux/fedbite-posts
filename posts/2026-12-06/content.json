@@ -1,0 +1,6 @@
+{"out":"posts/2026-12-06/slides","slides":[
+{"type":"cover","headline":["A Fed Hike Is","Expected.","The Size","Is Not."],"highlight_line":3,"size":98,"subtitle":"FedBite Fed Preview","brand":true},
+{"type":"highlight","title":"What Is Happening","big":"Dec 9","body":"The Fed decides after its Dec 8 to 9 meeting. A quarter-point hike is widely expected, but Governor Waller has said a half-point move may be needed."},
+{"type":"chart","title":"Fed Rate Ceiling","subtitle":"Upper end of target range, percent","bars":[{"label":"Before Sep","value":3.75,"text":"3.75"},{"label":"Now","value":4.0,"text":"4.00"},{"label":"+0.25 hike","value":4.25,"forecast":true,"text":"4.25"},{"label":"+0.50 hike","value":4.5,"forecast":true,"text":"4.50"}],"max":5,"body":"The Fed raised rates in September and held in October on a 10 to 2 vote."},
+{"type":"highlight","title":"Why It Matters","big":"3.75-4.00%","body":"Hikes raise borrowing costs on loans and credit cards. Chair Warsh avoids hinting at future moves, so the Fed's new projections will carry extra weight."},
+{"type":"list","title":"What to Watch Next","items":["Dec 9: Fed decision and Warsh press talk","Dec 9: New rate projections (dot plot)","Dec 10: November CPI inflation data"],"brand":true}]}
