@@ -208,3 +208,8 @@
 - Fed-meeting preview framing (hike expected, size debated) leads finance front pages alongside AI-chip and bitcoin selloff stories; the "what is priced in vs unknown" tension is the hook.
 - Nvidia/Huang scrutiny, bitcoin slide and gold jump sit beside Fed expectations; consequence framing beats raw prints.
 - Calm, dated, number-led tone before a major decision; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-07
+- Week-ahead framing ("Fed hike Wednesday, CPI Thursday, shutdown deadline Friday") leads finance front pages; the "stacked calendar of catalysts" angle is the hook.
+- AI/chip selloff (Nvidia, Oracle), jobs contraction and Fed-hike odds sit together; consequence framing beats raw prints.
+- Calm, dated, checklist tone suits a saveable weekly post; Yahoo Finance and CNBC front pages only, no engagement data visible. Style only, not facts.
