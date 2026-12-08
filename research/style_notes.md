@@ -213,3 +213,8 @@
 - Week-ahead framing ("Fed hike Wednesday, CPI Thursday, shutdown deadline Friday") leads finance front pages; the "stacked calendar of catalysts" angle is the hook.
 - AI/chip selloff (Nvidia, Oracle), jobs contraction and Fed-hike odds sit together; consequence framing beats raw prints.
 - Calm, dated, checklist tone suits a saveable weekly post; Yahoo Finance and CNBC front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-08
+- Governance-shock framing (a mega-cap misses a filing deadline) leads market wraps; the "number plus consequence" headline, such as dollars lost in one session, is the hook.
+- Chip selloff, Tesla/SpaceX talks ending and a near-certain Fed hike sit side by side; consequence framing beats raw prints.
+- Calm, dated, number-led tone the day before a major decision; search-result headlines only, no engagement data visible. Style only, not facts.
