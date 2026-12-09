@@ -218,3 +218,8 @@
 - Governance-shock framing (a mega-cap misses a filing deadline) leads market wraps; the "number plus consequence" headline, such as dollars lost in one session, is the hook.
 - Chip selloff, Tesla/SpaceX talks ending and a near-certain Fed hike sit side by side; consequence framing beats raw prints.
 - Calm, dated, number-led tone the day before a major decision; search-result headlines only, no engagement data visible. Style only, not facts.
+
+## 2026-12-09
+- Deadline-countdown framing ("shutdown in days, no deal yet") leads Washington-and-markets coverage; the "what each side wants" tension is the hook.
+- Iran-war funding limits sit beside a near-certain Fed hike and chip volatility; consequence framing beats raw procedural detail.
+- Calm, dated, neutral tone for politics; search-result headlines only (Washington Post, Korea Times, IBTimes), no engagement data visible. Style only, not facts.

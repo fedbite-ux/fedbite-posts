@@ -1,0 +1,64 @@
+{
+ "out": "posts/2026-12-09/slides",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": [
+    "Funding Runs Out",
+    "Friday. Congress",
+    "Has No Deal",
+    "Yet"
+   ],
+   "highlight_line": 2,
+   "size": 98,
+   "subtitle": "Breaking Market Story",
+   "brand": true
+  },
+  {
+   "type": "highlight",
+   "title": "What Happened",
+   "big": "Dec 11",
+   "body": "Federal funding expires Friday night. The House GOP released a stopgap through March 19. The Senate delayed its vote as Iran war funding limits stall talks."
+  },
+  {
+   "type": "chart",
+   "title": "Spending Bills Status",
+   "subtitle": "FY2027 bills, as of Nov 30",
+   "bars": [
+    {
+     "label": "House passed",
+     "value": 3,
+     "text": "3 of 12"
+    },
+    {
+     "label": "Senate passed",
+     "value": 0,
+     "text": "0 of 12"
+    },
+    {
+     "label": "Signed into law",
+     "value": 0,
+     "text": "0 of 12"
+    }
+   ],
+   "max": 12,
+   "body": "Congress has 12 annual spending bills. None is law, so a stopgap is the fallback."
+  },
+  {
+   "type": "highlight",
+   "title": "Why It Matters",
+   "big": "4th",
+   "body": "A lapse would be the fourth shutdown of Trump's second term. It could furlough or delay pay for federal workers, and it lands the same week as the Fed decision and CPI."
+  },
+  {
+   "type": "list",
+   "title": "Save: What to Watch Next",
+   "items": [
+    "Dec 9, 2 PM ET: Fed decision",
+    "Dec 10, 8:30 AM ET: November CPI",
+    "Dec 11, 11:59 PM ET: funding deadline"
+   ],
+   "brand": true
+  }
+ ]
+}
