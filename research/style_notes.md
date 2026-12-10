@@ -223,3 +223,8 @@
 - Deadline-countdown framing ("shutdown in days, no deal yet") leads Washington-and-markets coverage; the "what each side wants" tension is the hook.
 - Iran-war funding limits sit beside a near-certain Fed hike and chip volatility; consequence framing beats raw procedural detail.
 - Calm, dated, neutral tone for politics; search-result headlines only (Washington Post, Korea Times, IBTimes), no engagement data visible. Style only, not facts.
+
+## 2026-12-10
+- Decision-plus-signal framing ("Fed hikes, more to come in 2027") leads CNBC and Yahoo Finance; the "what the dots say next" angle is the hook.
+- Hawkish dot plot, political pressure on the Fed and a near-5% 10-year yield sit together; consequence framing beats raw prints.
+- Calm, dated, number-led tone the day of CPI; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
