@@ -228,3 +228,8 @@
 - Decision-plus-signal framing ("Fed hikes, more to come in 2027") leads CNBC and Yahoo Finance; the "what the dots say next" angle is the hook.
 - Hawkish dot plot, political pressure on the Fed and a near-5% 10-year yield sit together; consequence framing beats raw prints.
 - Calm, dated, number-led tone the day of CPI; CNBC and Yahoo Finance front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-11
+- Week-recap framing ("what moved markets this week") pairs a rate decision, a data print and a selloff; the single number plus consequence is the hook.
+- Hawkish Fed, 3.7% inflation and AI-stock volatility sit together; consequence framing beats raw prints.
+- Calm, dated, number-led tone on a Friday; Yahoo Finance and CNBC front pages only, no engagement data visible. Style only, not facts.
