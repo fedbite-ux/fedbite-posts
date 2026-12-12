@@ -233,3 +233,8 @@
 - Week-recap framing ("what moved markets this week") pairs a rate decision, a data print and a selloff; the single number plus consequence is the hook.
 - Hawkish Fed, 3.7% inflation and AI-stock volatility sit together; consequence framing beats raw prints.
 - Calm, dated, number-led tone on a Friday; Yahoo Finance and CNBC front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-12
+- Week-ahead framing ("more inflation data, AI earnings next week, year-end rally hopes dim", CNBC front page) leads Saturday; the "what could change the story" angle is the hook.
+- Two inflation gauges pointing in different directions (consumer vs producer) is a real contradiction; number-versus-number contrast beats a single print.
+- Calm, dated, number-led tone; CNBC front page headlines only, no engagement data visible. Style only, not facts.
