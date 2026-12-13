@@ -238,3 +238,8 @@
 - Week-ahead framing ("more inflation data, AI earnings next week, year-end rally hopes dim", CNBC front page) leads Saturday; the "what could change the story" angle is the hook.
 - Two inflation gauges pointing in different directions (consumer vs producer) is a real contradiction; number-versus-number contrast beats a single print.
 - Calm, dated, number-led tone; CNBC front page headlines only, no engagement data visible. Style only, not facts.
+
+## 2026-12-13
+- Consequence-plus-contrast framing ("oil sinks, but war not over") leads Friday/Saturday wraps; a real tension is the hook.
+- Oil, Fed hike path and AI-chip rebound sit together; a single confirmed number plus its consequence beats raw prints.
+- Calm, dated, number-led tone; search-result headlines only, no engagement data visible. Style only, not facts.
