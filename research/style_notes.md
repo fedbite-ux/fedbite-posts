@@ -243,3 +243,8 @@
 - Consequence-plus-contrast framing ("oil sinks, but war not over") leads Friday/Saturday wraps; a real tension is the hook.
 - Oil, Fed hike path and AI-chip rebound sit together; a single confirmed number plus its consequence beats raw prints.
 - Calm, dated, number-led tone; search-result headlines only, no engagement data visible. Style only, not facts.
+
+## 2026-12-14
+- Week-ahead framing ("inflation data, AI earnings, final triple witching of 2026", Finviz/Schaeffer's preview) leads Monday; a numbered "things to watch" list is the hook.
+- Producer prices, retail sales and AI/chip earnings (Oracle, Micron) sit together after a hawkish Fed; a dated checklist beats a narrative.
+- Calm, dated, schedule-led tone; search-result previews only, no engagement data visible (all recent posts show ~0 likes). Style only, not facts.
