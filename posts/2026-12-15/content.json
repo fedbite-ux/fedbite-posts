@@ -1,0 +1,7 @@
+{"out":"posts/2026-12-15/slides","slides":[
+{"type":"cover","headline":["Oracle Beat.","It Also Burned","$24.4 Billion","in Cash."],"highlight_line":2,"size":98,"subtitle":"Oracle: AI spending vs. cash","brand":true},
+{"type":"highlight","title":"What Happened","big":"+146%","body":"Oracle's cloud infrastructure sales hit $10.04B in fiscal Q2, reported Dec 14. Revenue was $22.09B vs about $21.3B expected. Shares rose about 3% after hours."},
+{"type":"chart","title":"The Spending Surprise","subtitle":"Oracle capital spending, billions of dollars","bars":[{"label":"Expected","value":20.2,"forecast":true,"text":"$20.2B"},{"label":"Actual","value":30.8,"text":"$30.8B"}],"max":36,"body":"Free cash flow was negative $24.4B vs negative $14.5B expected. Backlog: $638B."},
+{"type":"photo","title":"Why It Matters","photo":"photo.jpg","body":"Stocks fell Dec 14 (S&P 500 -1.15%) on worries about paying for the AI buildout. Oracle shows demand is real, but the bills are large."},
+{"type":"list","title":"Save: What to Watch Next","items":["Tue Dec 15: producer prices (PPI), 8:30 a.m. ET","Thu Dec 17: Micron earnings, a read on AI memory demand","Fri Dec 18: quarterly options expiration (triple witching)"],"brand":true}
+]}
