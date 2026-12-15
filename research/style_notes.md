@@ -248,3 +248,6 @@
 - Week-ahead framing ("inflation data, AI earnings, final triple witching of 2026", Finviz/Schaeffer's preview) leads Monday; a numbered "things to watch" list is the hook.
 - Producer prices, retail sales and AI/chip earnings (Oracle, Micron) sit together after a hawkish Fed; a dated checklist beats a narrative.
 - Calm, dated, schedule-led tone; search-result previews only, no engagement data visible (all recent posts show ~0 likes). Style only, not facts.
+
+## 2026-12-15
+- Number-led earnings headlines ("beats... cloud revenue jumps 80

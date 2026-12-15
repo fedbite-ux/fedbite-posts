@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-15",
+ "followers_count": 1954,
+ "media_count": 137,
+ "note": "Last 15 media: only 1 like total (reel 2026-12-10), 0 comments; carousels 0 likes. Trimmed to feed items above.",
+ "recent": [
+  {
+   "timestamp": "2026-12-15T01:16:00+0000",
+   "id": "18183970546448130",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-14T01:16:04+0000",
+   "id": "18193245343416641",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-13T01:15:57+0000",
+   "id": "18121873268018250",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-12T01:16:21+0000",
+   "id": "18208446721329342",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-11T01:16:09+0000",
+   "id": "18485113513143768",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-10T01:15:47+0000",
+   "id": "18655757134038870",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "timestamp": "2026-12-10T02:06:27+0000",
+   "id": "18039565163665946",
+   "like_count": 1,
+   "comments_count": 0
+  }
+ ]
+}
