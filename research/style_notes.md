@@ -251,3 +251,7 @@
 
 ## 2026-12-15
 - Number-led earnings headlines ("beats... cloud revenue jumps 80
+## 2026-12-15
+- Number-led earnings headlines (beat plus cloud growth) and driver-naming market recaps lead Yahoo and CNBC.
+- AI-financing worry sits beside a hawkish Fed and bank weakness; beat-versus-cash-burn contradiction is the angle.
+- Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.
