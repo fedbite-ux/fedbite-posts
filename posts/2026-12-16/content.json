@@ -1,0 +1,7 @@
+{"out":"posts/2026-12-16/slides","slides":[
+{"type":"cover","headline":["Core Prices","Ran Hot.","The Dow Fell","786 Points."],"highlight_line":3,"size":98,"subtitle":"PPI shock: stocks and Fed bets","brand":true},
+{"type":"highlight","title":"What Happened","big":"+0.4%","body":"Core producer prices (excluding food and energy) rose 0.4% in November vs about 0.2% expected. Headline PPI fell 0.1% as gasoline dropped 15.6%. Reported Dec 15."},
+{"type":"chart","title":"How Far Stocks Fell","subtitle":"Dec 15 close, daily change in percent","bars":[{"label":"Dow","value":1.62,"text":"-1.62%"},{"label":"S&P 500","value":1.3,"text":"-1.30%"},{"label":"Nasdaq","value":0.87,"text":"-0.87%"}],"max":2,"body":"All 11 S&P 500 sectors closed lower. The Dow ended at 47,713, below where it began 2026."},
+{"type":"photo","title":"Why It Matters","photo":"photo.jpg","body":"The Fed raised rates Dec 9 and signaled two more hikes in 2027. Hot core prices add to that case, and traders raised bets on a January hike (Reuters)."},
+{"type":"list","title":"Save: What to Watch Next","items":["Wed Dec 16: US retail sales, 8:30 a.m. ET","Thu Dec 17: housing starts, Micron earnings, mortgage rates","Fri Dec 18: quarterly options expiration (triple witching)"],"brand":true}
+]}

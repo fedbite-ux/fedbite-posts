@@ -255,3 +255,8 @@
 - Number-led earnings headlines (beat plus cloud growth) and driver-naming market recaps lead Yahoo and CNBC.
 - AI-financing worry sits beside a hawkish Fed and bank weakness; beat-versus-cash-burn contradiction is the angle.
 - Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-16
+- Hot-data-meets-selloff headlines ("core PPI hotter than expected, Dow drops ~800 points") lead CNBC, Yahoo and Reuters; a number plus market consequence is the hook.
+- Headline-down versus core-up is the real contradiction; Fed hike bets, AI-stock worries and Oracle's rally sit together.
+- Calm, dated, number-led tone; search snippets and article pages only, no engagement data visible. Style only, not facts.
