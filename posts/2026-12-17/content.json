@@ -1,0 +1,7 @@
+{"out":"posts/2026-12-17/slides","slides":[
+{"type":"cover","headline":["Chip Stocks","Jumped 6%","in One Day.","Fed Risk Stayed."],"highlight_line":1,"size":98,"subtitle":"Chip rebound, Micron earnings next","brand":true},
+{"type":"highlight","title":"What Happened","big":"+1.17%","body":"The S&P 500 rebounded Dec 16 after Tuesday's drop. Chipmakers led: AMD rose 9.3% and Micron 7.9% after an $8.5B Apple supply deal, plus reports the US may allow more chip exports to China."},
+{"type":"chart","title":"Wednesday's Rebound","subtitle":"Dec 16 close, daily change in percent","bars":[{"label":"Dow","value":0.43,"text":"+0.4%"},{"label":"S&P 500","value":1.17,"text":"+1.2%"},{"label":"Nasdaq","value":1.48,"text":"+1.5%"},{"label":"Micron","value":7.87,"text":"+7.9%"},{"label":"AMD","value":9.3,"text":"+9.3%"}],"max":10,"body":"The Dow fell 786 points on Tuesday, so this erased only part of the drop."},
+{"type":"photo","title":"Why It Matters","photo":"photo.jpg","body":"November retail sales were flat, but the core group rose 0.7% vs 0.4% expected. Strong spending keeps Fed hike risk alive: the Fed raised rates Dec 9 and projected two more hikes in 2027."},
+{"type":"list","title":"Save: What to Watch Next","items":["Thu Dec 17: Micron and Nike earnings, after the close","Thu Dec 17: housing starts data","Fri Dec 18: quarterly options expiration (triple witching)"],"brand":true}
+]}

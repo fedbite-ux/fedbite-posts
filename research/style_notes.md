@@ -260,3 +260,8 @@
 - Hot-data-meets-selloff headlines ("core PPI hotter than expected, Dow drops ~800 points") lead CNBC, Yahoo and Reuters; a number plus market consequence is the hook.
 - Headline-down versus core-up is the real contradiction; Fed hike bets, AI-stock worries and Oracle's rally sit together.
 - Calm, dated, number-led tone; search snippets and article pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-17
+- Rebound-after-selloff recaps name the driver (chip rally, Apple deal, US-China chip hopes) and lead Yahoo, Motley Fool and Benzinga; one confirmed number plus its consequence is the hook.
+- Earnings-eve framing (Micron, Nike after the close) pairs with Fed hike risk; "good day, unresolved risk" is the tension.
+- Calm, dated, number-led tone; search results and article pages only, no engagement data visible. Style only, not facts.
