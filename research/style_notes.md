@@ -265,3 +265,8 @@
 - Rebound-after-selloff recaps name the driver (chip rally, Apple deal, US-China chip hopes) and lead Yahoo, Motley Fool and Benzinga; one confirmed number plus its consequence is the hook.
 - Earnings-eve framing (Micron, Nike after the close) pairs with Fed hike risk; "good day, unresolved risk" is the tension.
 - Calm, dated, number-led tone; search results and article pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-18
+- Friday recap framing ("what moved markets this week", numbered stories) leads; number plus consequence is the hook.
+- Oracle AI cash burn, hot core PPI and strong core retail sales all feed one theme: Fed hike risk.
+- Calm, dated, number-led tone; search results only (Dec 17-18 wraps not yet indexed), no engagement data visible. Style only, not facts.

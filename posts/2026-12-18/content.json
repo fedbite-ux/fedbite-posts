@@ -1,0 +1,7 @@
+{"out":"posts/2026-12-18/slides","slides":[
+{"type":"cover","headline":["3 Stories That","Moved Markets","This Week:","AI, PPI, Spending"],"highlight_line":1,"size":98,"subtitle":"FedBite Week in Review","brand":true},
+{"type":"highlight","title":"1. AI Spending Rattled Stocks","big":"-$24.4B","body":"Oracle beat estimates on Dec 14 but reported negative free cash flow of $24.4 billion after heavy AI capex. The S&P 500 fell 1.15% that day."},
+{"type":"highlight","title":"2. Core Prices Ran Hot","big":"+0.4%","body":"November core PPI rose 0.4% (Dec 15), above the roughly 0.2% expected. The Dow fell 786 points, or 1.62%, that day."},
+{"type":"highlight","title":"3. Spending Held Up","big":"+0.7%","body":"Core retail sales (control group) rose 0.7% in November vs about 0.4% expected, even as total sales were flat. Stocks rebounded 1.17% on Dec 16."},
+{"type":"list","title":"Save: What to Watch Next","items":["Fri Dec 18: quarterly options expiration","Dec 24 and 31: Freddie Mac mortgage rates","Jan 26 to 27: next Fed meeting"],"brand":true}
+]}
