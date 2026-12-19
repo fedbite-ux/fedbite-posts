@@ -270,3 +270,8 @@
 - Friday recap framing ("what moved markets this week", numbered stories) leads; number plus consequence is the hook.
 - Oracle AI cash burn, hot core PPI and strong core retail sales all feed one theme: Fed hike risk.
 - Calm, dated, number-led tone; search results only (Dec 17-18 wraps not yet indexed), no engagement data visible. Style only, not facts.
+
+## 2026-12-19
+- Weekly-gain recaps with a contradiction ("rates rising, stocks surge") and a driver name (Nvidia, chips) lead CNBC, Yahoo and market-wrap sites.
+- Fed hike path, AI-chip swings (Nvidia up, Micron down on guidance) and central-bank hikes (ECB, BoJ) sit together; tension is rally versus rate path.
+- Calm, dated, number-led tone; search results and article pages only, no engagement data visible. Style only, not facts.

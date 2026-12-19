@@ -1,0 +1,7 @@
+{"out":"posts/2026-12-19/slides","slides":[
+{"type":"cover","headline":["Rates Are Rising.","Stocks Still","Jumped 3.3%","This Week"],"highlight_line":2,"size":98,"subtitle":"Top Story","brand":true},
+{"type":"highlight","title":"What Happened","big":"+3.3%","body":"The S&P 500 closed at 7,301.33 on Dec 18, up 3.3% for the week. The Nasdaq gained 5.5% and the Dow 1.2%."},
+{"type":"chart","title":"A Three-Day Surge","subtitle":"S&P 500 daily change, Dec 16 to 18","bars":[{"label":"Wed Dec 16","value":1.17,"text":"+1.2%"},{"label":"Thu Dec 17","value":3.19,"text":"+3.2%"},{"label":"Fri Dec 18","value":1.46,"text":"+1.5%"}],"max":4,"body":"Nvidia rose nearly 12% on Thursday as all 11 sectors gained."},
+{"type":"highlight","title":"Why It Matters","big":"4.6%","body":"Fed officials' median forecast for the end-2027 rate, vs 4.00% to 4.25% now. A rally does not change that path."},
+{"type":"list","title":"Save: What to Watch Next","items":["Mon Dec 21: S&P 500 index rebalance","Wed Dec 23: PCE inflation and GDP, 8:30 a.m. ET","Thu Dec 24: stocks close at 1 p.m. ET"],"brand":true}
+]}
