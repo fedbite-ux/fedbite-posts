@@ -1,0 +1,7 @@
+{"out":"posts/2026-12-20/slides","slides":[
+{"type":"cover","headline":["Mortgage Rates","Dipped to 7.15%.","Builder Mood Is","Lowest Since 2012."],"highlight_line":3,"size":96,"subtitle":"The US housing freeze","brand":true},
+{"type":"highlight","title":"What Happened","big":"24","body":"The home builder confidence index fell 1 point to 24 in December, its lowest since April 2012 (scale 0 to 100, NAHB, Dec 16). 42% of builders cut prices and 64% offered incentives."},
+{"type":"chart","title":"Housing Is Shrinking","subtitle":"Change vs a year earlier, November, percent","bars":[{"label":"Permits","value":18.2,"text":"-18.2%"},{"label":"Starts","value":15.4,"text":"-15.4%"},{"label":"Resales","value":14.7,"text":"-14.7%"}],"max":20,"body":"Permits and starts are single-family homes (Census). Resales are existing homes (NAR)."},
+{"type":"highlight","title":"Why It Matters","big":"7.15%","body":"The 30-year mortgage rate (Freddie Mac, Dec 17) fell from 7.23% but is still about 1 point above a year ago. Builders blame high rates and costs; NAHB's chief economist called weak building a warning sign for 2027."},
+{"type":"list","title":"Save: What to Watch Next","items":["Every Thursday: Freddie Mac 30-year mortgage rate","Jan 12: NAR existing-home sales, December","Jan 20: Census housing starts, December"],"brand":true}
+]}

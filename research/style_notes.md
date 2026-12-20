@@ -275,3 +275,8 @@
 - Weekly-gain recaps with a contradiction ("rates rising, stocks surge") and a driver name (Nvidia, chips) lead CNBC, Yahoo and market-wrap sites.
 - Fed hike path, AI-chip swings (Nvidia up, Micron down on guidance) and central-bank hikes (ECB, BoJ) sit together; tension is rally versus rate path.
 - Calm, dated, number-led tone; search results and article pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-20
+- Contrast headlines lead CNBC today ("wholesale prices fell, but core rose"; "Corporate America grows while Main Street feels squeezed"); two opposing numbers in one line is the hook.
+- Central-bank hikes (Japan, ECB) and "what's next" framing sit beside Yahoo's number-plus-warning headlines ("cut in half", "$16B a day, picks tanking").
+- Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.
