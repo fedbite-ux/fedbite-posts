@@ -280,3 +280,8 @@
 - Contrast headlines lead CNBC today ("wholesale prices fell, but core rose"; "Corporate America grows while Main Street feels squeezed"); two opposing numbers in one line is the hook.
 - Central-bank hikes (Japan, ECB) and "what's next" framing sit beside Yahoo's number-plus-warning headlines ("cut in half", "$16B a day, picks tanking").
 - Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-21
+- Week-ahead framing ("holiday trading, inflation data, key things to watch") leads Yahoo and calendar sites; one dated event plus its consequence is the hook.
+- Wednesday's PCE and GDP sit inside a shortened holiday week; thin trading versus a Fed that just hiked is the tension.
+- Calm, dated, checklist tone; search results and calendar pages only (CNBC most-read not retrievable), no engagement data visible. Style only, not facts.
