@@ -285,3 +285,8 @@
 - Week-ahead framing ("holiday trading, inflation data, key things to watch") leads Yahoo and calendar sites; one dated event plus its consequence is the hook.
 - Wednesday's PCE and GDP sit inside a shortened holiday week; thin trading versus a Fed that just hiked is the tension.
 - Calm, dated, checklist tone; search results and calendar pages only (CNBC most-read not retrievable), no engagement data visible. Style only, not facts.
+
+## 2026-12-22
+- Contrast headlines lead CNBC and Yahoo ("10-year yield retakes 5%" beside "Wall St closes higher for fourth straight day"); two opposing signals in one line is the hook.
+- Pre-holiday framing (thin trading, PCE Wednesday) and rate-hike risk sit together; consequence for loans and mortgages is the angle.
+- Calm, dated, number-led tone; front pages only, no engagement data visible (recent posts ~0 likes). Style only, not facts.
