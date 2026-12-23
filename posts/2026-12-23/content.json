@@ -1,0 +1,64 @@
+{
+"out": "posts/2026-12-23/slides",
+"slides": [
+{
+"type": "cover",
+"headline": [
+"Nvidia's Credit",
+"Rating Was Cut.",
+"The Cause Isn't",
+"Its Business."
+],
+"highlight_line": 1,
+"size": 98,
+"subtitle": "FedBite Top Story",
+"brand": true
+},
+{
+"type": "highlight",
+"title": "What Happened Dec 22",
+"big": "AA to AA-",
+"body": "S&P Global Ratings cut Nvidia's credit rating one notch and set a negative outlook. It cited weak internal controls and export-compliance probes. No violations are established."
+},
+{
+"type": "chart",
+"title": "The Balance Sheet",
+"subtitle": "Billions of US dollars",
+"bars": [
+{
+"label": "Cash",
+"value": 53.5,
+"text": "$53.5B"
+},
+{
+"label": "Debt",
+"value": 32.4,
+"text": "$32.4B"
+},
+{
+"label": "Max guarantees",
+"value": 118,
+"text": "$118B"
+}
+],
+"max": 130,
+"body": "S&P calls the business strong. $118B is a cap on guarantees, none paid."
+},
+{
+"type": "highlight",
+"title": "Why It Matters to You",
+"big": "-4.5%",
+"body": "Nvidia shares closed about 4.5% lower Tuesday, also hit by a chip export bill. AMD fell about 5%. AA- is still investment grade, but another cut is possible."
+},
+{
+"type": "list",
+"title": "Save: What to Watch Next",
+"items": [
+"Wed Dec 23, 8:30 a.m. ET: PCE inflation and Q3 GDP",
+"Will the chip export-control bill become law?",
+"Any S&P update: the outlook stays negative"
+],
+"brand": true
+}
+]
+}

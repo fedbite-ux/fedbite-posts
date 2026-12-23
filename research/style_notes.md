@@ -290,3 +290,8 @@
 - Contrast headlines lead CNBC and Yahoo ("10-year yield retakes 5%" beside "Wall St closes higher for fourth straight day"); two opposing signals in one line is the hook.
 - Pre-holiday framing (thin trading, PCE Wednesday) and rate-hike risk sit together; consequence for loans and mortgages is the angle.
 - Calm, dated, number-led tone; front pages only, no engagement data visible (recent posts ~0 likes). Style only, not facts.
+
+## 2026-12-23
+- Cause-versus-effect headlines lead Yahoo and CNBC ("Nvidia stock sinks 4% after S&P cuts credit rating"; "10-year yield remains above 5%"); one named company plus one concrete action is the hook.
+- Chips, Iran shipping attacks and a looming PCE report sit together; angle is risk piling up before the inflation print and the holiday.
+- Calm, dated, number-led tone; front pages and search results only, no engagement data visible. Style only, not facts.
