@@ -295,3 +295,8 @@
 - Cause-versus-effect headlines lead Yahoo and CNBC ("Nvidia stock sinks 4% after S&P cuts credit rating"; "10-year yield remains above 5%"); one named company plus one concrete action is the hook.
 - Chips, Iran shipping attacks and a looming PCE report sit together; angle is risk piling up before the inflation print and the holiday.
 - Calm, dated, number-led tone; front pages and search results only, no engagement data visible. Style only, not facts.
+
+## 2026-12-24
+- Consequence headlines lead Yahoo ("Hotter PCE inflation points to January rate hike"); number plus what it means for the Fed is the hook.
+- Contrast and number patterns dominate the front page (small move vs big result; a figure plus a named actor); pre-holiday thin-trading framing persists.
+- Calm, dated, number-led tone; front page and search results only, no engagement data visible. Style only, not facts.

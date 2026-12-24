@@ -1,0 +1,10 @@
+{
+"out": "posts/2026-12-24/slides",
+"slides": [
+{"type":"cover","headline":["Prices Rose Just","0.1% in November.","Core Inflation Still","Climbed to 3.4%."],"highlight_line":3,"size":90,"subtitle":"FedBite Top Story","brand":true},
+{"type":"highlight","title":"What the BEA Reported Dec 23","big":"3.4%","body":"Core PCE, which excludes food and energy, rose 3.4% from a year earlier in November, up from 3.3% in October. The monthly gain was 0.2%. Headline PCE: +0.1% for the month, 3.8% for the year."},
+{"type":"chart","title":"PCE Inflation, Year over Year","subtitle":"Percent, November 2026 unless noted","bars":[{"label":"Core Oct","value":3.3,"text":"3.3%"},{"label":"Core Nov","value":3.4,"text":"3.4%"},{"label":"Headline Nov","value":3.8,"text":"3.8%"},{"label":"Fed goal","value":2.0,"text":"2.0%","forecast":true}],"max":4.5,"body":"The Fed's long-run goal is 2% for overall PCE inflation."},
+{"type":"highlight","title":"Why It Matters to You","big":"5.03%","body":"The 10-year Treasury yield closed near 5.03% on Dec 23. The Fed raised rates to 4.00% to 4.25% on Dec 9 and projected more hikes in 2027. Traders still see a January hike as possible."},
+{"type":"list","title":"Save: What to Watch Next","items":["Dec 24: US stocks close at 1 p.m. ET; Dec 25 closed","Jan 8: December jobs report; Jan 13: December CPI","Jan 26 to 27: next Fed meeting, rate decision"],"brand":true}
+]
+}
