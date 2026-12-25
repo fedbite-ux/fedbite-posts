@@ -300,3 +300,8 @@
 - Consequence headlines lead Yahoo ("Hotter PCE inflation points to January rate hike"); number plus what it means for the Fed is the hook.
 - Contrast and number patterns dominate the front page (small move vs big result; a figure plus a named actor); pre-holiday thin-trading framing persists.
 - Calm, dated, number-led tone; front page and search results only, no engagement data visible. Style only, not facts.
+
+## 2026-12-25
+- Year-end "Santa Claus rally" and "year of market shocks" recaps lead Yahoo and CNBC; weekly-gain-versus-warning is the common frame.
+- Fed hike pricing, AI-chip policy fights (export bill) and sticky inflation sit together; tension is a rally against a hotter inflation print.
+- Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.
