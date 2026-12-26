@@ -1,0 +1,65 @@
+{
+ "out": "posts/2026-12-26/slides",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": [
+    "Layoffs Are the",
+    "Lowest Since 1969.",
+    "So Why Is the Fed",
+    "Still Eyeing a Hike?"
+   ],
+   "highlight_line": 1,
+   "size": 94,
+   "subtitle": "Jobless claims, Dec 23",
+   "brand": true
+  },
+  {
+   "type": "highlight",
+   "title": "What Happened",
+   "big": "181,000",
+   "body": "New US jobless claims held at 181,000 in the week ended Dec 19, unchanged from the week before and below the 190,000 economists expected (Labor Department, Dec 23)."
+  },
+  {
+   "type": "chart",
+   "title": "Claims vs Expectations",
+   "subtitle": "Thousands of claims, week ended Dec 19, 2026",
+   "bars": [
+    {
+     "label": "Expected",
+     "value": 190,
+     "forecast": true,
+     "text": "190K"
+    },
+    {
+     "label": "Actual",
+     "value": 181,
+     "text": "181K"
+    },
+    {
+     "label": "4-wk avg",
+     "value": 184.5,
+     "text": "184.5K"
+    }
+   ],
+   "max": 220,
+   "body": "Four-week average: lowest since June 1969. Continuing claims: 1.652M, lowest since Feb 2023."
+  },
+  {
+   "type": "highlight",
+   "title": "Why It Matters",
+   "big": "3.4%",
+   "body": "Core PCE inflation in November (BEA). With few layoffs, spending can hold up and keep prices sticky, which can give the Fed room to hike."
+  },
+  {
+   "type": "list",
+   "title": "Save: What to Watch Next",
+   "items": [
+    "Dec 31: next weekly jobless claims (usual Thursday release)",
+    "Jan 8: December jobs report (BLS, 8:30 a.m. ET)",
+    "Jan 26 to 27: Fed meeting and rate decision"
+   ],
+   "brand": true
+  }
+ ]
+}

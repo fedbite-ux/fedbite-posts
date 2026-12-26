@@ -305,3 +305,8 @@
 - Year-end "Santa Claus rally" and "year of market shocks" recaps lead Yahoo and CNBC; weekly-gain-versus-warning is the common frame.
 - Fed hike pricing, AI-chip policy fights (export bill) and sticky inflation sit together; tension is a rally against a hotter inflation print.
 - Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-26
+- Contrast headlines dominate coverage of the labor data ("layoffs near 57-year lows" beside Fed hike pricing); a record-low figure versus a hawkish Fed is the tension.
+- Year-end recaps and "what to watch in January" framing (jobs report, Fed meeting) lead calendar and bond-market pieces; dated checkpoints are the hook.
+- Calm, number-led, low-hire/low-fire tone; search results and syndicated wire pages only (front pages not retrievable), no engagement data visible. Style only, not facts.
