@@ -310,3 +310,8 @@
 - Contrast headlines dominate coverage of the labor data ("layoffs near 57-year lows" beside Fed hike pricing); a record-low figure versus a hawkish Fed is the tension.
 - Year-end recaps and "what to watch in January" framing (jobs report, Fed meeting) lead calendar and bond-market pieces; dated checkpoints are the hook.
 - Calm, number-led, low-hire/low-fire tone; search results and syndicated wire pages only (front pages not retrievable), no engagement data visible. Style only, not facts.
+
+## 2026-12-27
+- Consequence and contrast headlines lead Yahoo and CNBC (Santa Claus rally, "depression" remark, Nvidia spending); one number plus a tension is the hook.
+- Cost-of-living items (property taxes, COLA, health plans) sit high; everyday-money angle beats pure market talk.
+- Calm, dated, number-led tone; front pages only, no engagement data. Style only, not facts.

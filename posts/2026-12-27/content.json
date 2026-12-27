@@ -1,0 +1,7 @@
+{"out":"posts/2026-12-27/slides","slides":[
+{"type":"cover","headline":["Iran Keeps Hitting","Tankers. So Why Did","Diesel Fall Below","$5 a Gallon?"],"highlight_line":3,"size":84,"subtitle":"Diesel, Dec 24","brand":true},
+{"type":"highlight","title":"What Happened","big":"$4.99","body":"US diesel fell below $5 a gallon on Dec 24 for the first time since July, AAA data show. That is about 24% below the Sept 22 record of $6.53."},
+{"type":"chart","title":"Diesel Price per Gallon","subtitle":"US average, AAA","bars":[{"label":"Dec 2025","value":3.58,"forecast":true,"text":"$3.58"},{"label":"Dec 24","value":4.99,"text":"$4.99"},{"label":"Sept 22 peak","value":6.53,"text":"$6.53"}],"max":7,"body":"Still about 39% above a year ago (AAA). Dec 2025 level per NPR."},
+{"type":"highlight","title":"Why It Matters","big":"Supply","body":"Rystad Energy calls the drop largely supply driven: Gulf crude exports are near pre-war levels and US refineries run at record capacity. Trucks, trains and farms burn diesel, so costs flow into prices."},
+{"type":"list","title":"Save: What to Watch Next","items":["Dec 28: weekly EIA diesel and gasoline prices","Jan 8: December jobs report (BLS, 8:30 a.m. ET)","Jan 26 to 27: Fed meeting and rate decision"],"brand":true}
+]}
