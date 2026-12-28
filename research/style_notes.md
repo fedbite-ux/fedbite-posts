@@ -315,3 +315,8 @@
 - Consequence and contrast headlines lead Yahoo and CNBC (Santa Claus rally, "depression" remark, Nvidia spending); one number plus a tension is the hook.
 - Cost-of-living items (property taxes, COLA, health plans) sit high; everyday-money angle beats pure market talk.
 - Calm, dated, number-led tone; front pages only, no engagement data. Style only, not facts.
+
+## 2026-12-28
+- Contrast and number headlines lead Yahoo and CNBC (a record gold high versus a one-third fall, chip stocks versus bitcoin); a number set against a tension is the hook.
+- Inflation and central-bank tightening dominate economy pages; week-ahead pieces focus on a few dated checkpoints readers can save.
+- Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.

@@ -1,0 +1,64 @@
+{
+ "out": "posts/2026-12-28/slides",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": [
+    "$183 Billion",
+    "of Treasury Debt",
+    "Goes on Sale",
+    "This Week"
+   ],
+   "highlight_line": 0,
+   "size": 98,
+   "subtitle": "FedBite Week Ahead",
+   "brand": true
+  },
+  {
+   "type": "highlight",
+   "title": "The Week at a Glance",
+   "big": "$183B",
+   "body": "Treasury sells 2-, 5- and 7-year notes on Dec 28 and 29. Fed minutes follow Wednesday. Markets close Friday for New Year's Day."
+  },
+  {
+   "type": "chart",
+   "title": "Three Auctions, One Total",
+   "subtitle": "Treasury note sales, $ billions",
+   "bars": [
+    {
+     "label": "2-year (Mon)",
+     "value": 69,
+     "text": "$69B"
+    },
+    {
+     "label": "5-year (Mon)",
+     "value": 70,
+     "text": "$70B"
+    },
+    {
+     "label": "7-year (Tue)",
+     "value": 44,
+     "text": "$44B"
+    }
+   ],
+   "max": 80,
+   "body": "Sizes as announced. The 10-year yield was near 5.03% after last week's PCE inflation data."
+  },
+  {
+   "type": "photo",
+   "title": "Why It Matters",
+   "photo": "photo.jpg",
+   "body": "Yields steer mortgage rates: Freddie Mac put the 30-year at 7.21% on Dec 24. Wednesday's Fed minutes add detail on the Dec 8-9 meeting."
+  },
+  {
+   "type": "list",
+   "title": "Save: This Week's Checklist",
+   "items": [
+    "Mon-Tue Dec 28-29: 2-, 5- and 7-year note auctions",
+    "Wed Dec 30, 2 p.m. ET: Fed minutes of Dec 8-9 meeting",
+    "Thu Dec 31: jobless claims. Fri Jan 1: markets closed"
+   ],
+   "brand": true
+  }
+ ]
+}
