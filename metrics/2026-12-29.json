@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-29",
+ "followers_count": 1955,
+ "media_count": 172,
+ "note": "Last 15 posts all show 0 likes and 0 comments via this connection; full list abbreviated to 3 most recent here.",
+ "recent_posts": [
+  {
+   "id": "18108447149176931",
+   "timestamp": "2026-12-29T01:10:53+0000",
+   "permalink": "https://www.instagram.com/p/Dhg3cOkBtbe/",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "id": "18141430585709516",
+   "timestamp": "2026-12-28T02:08:32+0000",
+   "permalink": "https://www.instagram.com/reel/DheZJKioDUO/",
+   "like_count": 0,
+   "comments_count": 0
+  },
+  {
+   "id": "18123492113017291",
+   "timestamp": "2026-12-28T01:11:02+0000",
+   "permalink": "https://www.instagram.com/p/DheSpuZjYJS/",
+   "like_count": 0,
+   "comments_count": 0
+  }
+ ]
+}
