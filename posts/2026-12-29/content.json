@@ -1,0 +1,69 @@
+{
+ "out": "posts/2026-12-29/slides",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": [
+    "The 2-Year Note",
+    "Just Sold at Its",
+    "Highest Yield",
+    "Since May 2024"
+   ],
+   "highlight_line": 2,
+   "size": 96,
+   "subtitle": "Bond Market Watch",
+   "brand": true
+  },
+  {
+   "type": "highlight",
+   "title": "What Happened Monday",
+   "big": "4.864%",
+   "body": "The Treasury sold $69B of 2-year notes at that high yield, the highest since May 2024. Demand was softer than in November."
+  },
+  {
+   "type": "chart",
+   "title": "Yields Keep Climbing",
+   "subtitle": "Yield in percent",
+   "bars": [
+    {
+     "label": "2-yr Nov",
+     "value": 4.703,
+     "text": "4.703%"
+    },
+    {
+     "label": "2-yr Dec",
+     "value": 4.864,
+     "text": "4.864%"
+    },
+    {
+     "label": "5-yr Dec",
+     "value": 4.888,
+     "text": "4.888%"
+    },
+    {
+     "label": "10-yr now",
+     "value": 5.03,
+     "text": "~5.03%"
+    }
+   ],
+   "max": 5.5,
+   "body": "Auction yields vs the 10-year market yield. 2-year bid-to-cover fell to 2.47 from 2.65 in November."
+  },
+  {
+   "type": "highlight",
+   "title": "Why It Matters",
+   "big": "Higher",
+   "body": "Short-term yields track Fed rate expectations. Markets see a January hike as likely, which can keep borrowing costs high for loans and mortgages."
+  },
+  {
+   "type": "list",
+   "title": "Save: What to Watch Next",
+   "items": [
+    "Tue Dec 29, 1 p.m. ET: $44B 7-year note auction",
+    "Wed Dec 30, 2 p.m. ET: Fed minutes of Dec 8-9 meeting",
+    "Thu Dec 31: jobless claims. Fri Jan 1: markets closed"
+   ],
+   "brand": true
+  }
+ ]
+}

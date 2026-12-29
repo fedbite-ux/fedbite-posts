@@ -320,3 +320,8 @@
 - Contrast and number headlines lead Yahoo and CNBC (a record gold high versus a one-third fall, chip stocks versus bitcoin); a number set against a tension is the hook.
 - Inflation and central-bank tightening dominate economy pages; week-ahead pieces focus on a few dated checkpoints readers can save.
 - Calm, dated, number-led tone; front pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-29
+- Number-plus-milestone headlines ("highest since...") and bond-auction demand stories lead market sites; a named yield level with a date comparison is the hook.
+- Stocks near flat while bonds move is the common tension; year-end thin trading and Fed-minutes previews frame the angle.
+- Calm, dated, number-led tone; search results only (front pages not retrievable), no engagement data visible. Style only, not facts.
