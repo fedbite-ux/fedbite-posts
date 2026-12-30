@@ -1,0 +1,69 @@
+{
+ "out": "posts/2026-12-30/slides",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": [
+    "The 10-Year Yield",
+    "Is Above 5%.",
+    "Fed Minutes",
+    "Land Today"
+   ],
+   "highlight_line": 1,
+   "size": 90,
+   "subtitle": "Bond Market Watch",
+   "brand": true
+  },
+  {
+   "type": "highlight",
+   "title": "What Happened Tuesday",
+   "big": "5.06%",
+   "body": "The 10-year Treasury yield rose to about 5.06%. Big tech fell, and the S&P 500 lost 0.3% to 7,393 for a second straight drop."
+  },
+  {
+   "type": "chart",
+   "title": "Yields vs the Fed's Rate",
+   "subtitle": "Percent, Dec 29 (2-yr and 30-yr: morning)",
+   "bars": [
+    {
+     "label": "Fed top rate",
+     "value": 4.25,
+     "text": "4.25%"
+    },
+    {
+     "label": "2-year",
+     "value": 4.89,
+     "text": "~4.89%"
+    },
+    {
+     "label": "10-year",
+     "value": 5.06,
+     "text": "~5.06%"
+    },
+    {
+     "label": "30-year",
+     "value": 5.48,
+     "text": "~5.48%"
+    }
+   ],
+   "max": 6,
+   "body": "Market yields sit above the Fed's 4.00% to 4.25% target range."
+  },
+  {
+   "type": "photo",
+   "title": "Why It Matters",
+   "photo": "photo.jpg",
+   "body": "Long-term yields help set borrowing costs, and higher yields pressure richly valued tech stocks. Markets price about an 8-in-10 chance of a January Fed hike (CME, Dec 28 to 29)."
+  },
+  {
+   "type": "list",
+   "title": "Save: What to Watch Next",
+   "items": [
+    "Wed Dec 30, 2 p.m. ET: Fed minutes of Dec 8 to 9 meeting",
+    "Thu Dec 31: last 2026 trading day; Jan 1 closed",
+    "Jan 26 to 27: next Fed meeting"
+   ],
+   "brand": true
+  }
+ ]
+}

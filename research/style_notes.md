@@ -325,3 +325,8 @@
 - Number-plus-milestone headlines ("highest since...") and bond-auction demand stories lead market sites; a named yield level with a date comparison is the hook.
 - Stocks near flat while bonds move is the common tension; year-end thin trading and Fed-minutes previews frame the angle.
 - Calm, dated, number-led tone; search results only (front pages not retrievable), no engagement data visible. Style only, not facts.
+
+## 2026-12-30
+- Number-plus-tension headlines lead CNBC and Yahoo market wraps (a yield level above a round threshold beside falling tech stocks); "what's due today" framing for Fed minutes is common.
+- Inflation, hike odds and tech sell-offs sit together; the everyday angle is borrowing costs rather than index points.
+- Calm, dated, number-led tone; wire and market-wrap pages only, no engagement data visible. Style only, not facts.
