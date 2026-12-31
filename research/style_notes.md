@@ -330,3 +330,8 @@
 - Number-plus-tension headlines lead CNBC and Yahoo market wraps (a yield level above a round threshold beside falling tech stocks); "what's due today" framing for Fed minutes is common.
 - Inflation, hike odds and tech sell-offs sit together; the everyday angle is borrowing costs rather than index points.
 - Calm, dated, number-led tone; wire and market-wrap pages only, no engagement data visible. Style only, not facts.
+
+## 2026-12-31
+- Plain declarative "officials see more hikes, some open to bigger moves" headlines lead CNBC; paired with number-led and contrast pieces (gold's drop, record restaurant bankruptcies).
+- Question-plus-contrast framing ("are markets past peak fear despite the oil surge?") shows up; year-end recaps dominate.
+- Calm, dated, number-led tone; CNBC front page only, no engagement data (all recent posts show 0 likes/comments in metrics). Style only, not facts.

@@ -1,0 +1,6 @@
+{"out":"posts/2026-12-31/slides","slides":[
+{"type":"cover","headline":["Fed Minutes:","More Hikes Ahead,","Rate Near 4.6%","By End of 2027"],"highlight_line":2,"size":92,"subtitle":"Fed Watch","brand":true},
+{"type":"highlight","title":"What the Minutes Said","big":"Almost all","body":"Almost all Fed officials said more rate increases would likely be appropriate. Most saw progress on inflation as stalled. A couple weighed a bigger 0.50-point hike in December."},
+{"type":"chart","title":"Where the Fed Sees Its Rate","subtitle":"Median projection, end of year, percent","bars":[{"label":"2026","value":4.1,"text":"4.1%"},{"label":"2027","value":4.6,"forecast":true,"text":"4.6%"},{"label":"2028","value":4.1,"forecast":true,"text":"4.1%"},{"label":"Long run","value":3.4,"forecast":true,"text":"3.4%"}],"max":5.5,"body":"Officials' forecasts, not promises. The rate is now 4.00% to 4.25%."},
+{"type":"highlight","title":"Why It Matters","big":"5.07%","body":"The 10-year Treasury yield held at 5.07% on Dec 30 as the S&P 500 fell 0.8%. Higher rates raise borrowing costs for mortgages and loans."},
+{"type":"list","title":"Save: What to Watch Next","items":["Thu Dec 31: weekly jobless claims; last 2026 trading day","Fri Jan 1: US stock markets closed","Jan 26 to 27: next Fed meeting"],"brand":true}]}
