@@ -335,3 +335,8 @@
 - Plain declarative "officials see more hikes, some open to bigger moves" headlines lead CNBC; paired with number-led and contrast pieces (gold's drop, record restaurant bankruptcies).
 - Question-plus-contrast framing ("are markets past peak fear despite the oil surge?") shows up; year-end recaps dominate.
 - Calm, dated, number-led tone; CNBC front page only, no engagement data (all recent posts show 0 likes/comments in metrics). Style only, not facts.
+
+## 2027-01-01
+- Year-end recap headlines lead the news ("smallest gain since 2022", worst-year framing); a single annual number set against a tension is the hook.
+- Oil, Iran risk and yields sit beside stock recaps; the everyday angle is borrowing costs and what the new year brings.
+- Calm, dated, number-led tone; search results and wire pages only, no engagement data (all recent posts show 0 likes/comments). Style only, not facts.
