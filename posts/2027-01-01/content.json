@@ -1,0 +1,6 @@
+{"out":"posts/2027-01-01/slides","slides":[
+{"type":"cover","headline":["S&P 500 Gained","6.1% in 2026:","Weakest Year","Since 2022"],"highlight_line":1,"size":98,"subtitle":"FedBite Week in Review","brand":true},
+{"type":"chart","title":"Number of the Week: 6.1%","subtitle":"2026 gain by index, percent","bars":[{"label":"S&P 500","value":6.1,"text":"6.1%"},{"label":"Nasdaq","value":5.4,"text":"5.4%"},{"label":"Dow","value":3.0,"text":"3.0%"}],"max":8,"body":"All three fell about 1% on Dec 31, the last trading day of the year."},
+{"type":"highlight","title":"Story 2: The Fed Minutes","big":"Almost all","body":"Almost all Fed officials said more rate hikes would likely be appropriate. Most saw progress on inflation as stalled. The rate is 4.00% to 4.25%."},
+{"type":"highlight","title":"Story 3: Yields Above 5%","big":"5.07%","body":"The 10-year Treasury yield on Dec 30. Higher yields tend to keep mortgage and loan rates elevated. Freddie Mac's 30-year rate was 7.21% on Dec 24."},
+{"type":"list","title":"Save: What to Watch Next","items":["Mon Jan 4: US stock markets reopen","Fri Jan 8: December jobs report, 8:30 a.m. ET","Jan 26 to 27: next Fed meeting"],"brand":true}]}
