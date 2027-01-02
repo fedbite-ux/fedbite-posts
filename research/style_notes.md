@@ -340,3 +340,8 @@
 - Year-end recap headlines lead the news ("smallest gain since 2022", worst-year framing); a single annual number set against a tension is the hook.
 - Oil, Iran risk and yields sit beside stock recaps; the everyday angle is borrowing costs and what the new year brings.
 - Calm, dated, number-led tone; search results and wire pages only, no engagement data (all recent posts show 0 likes/comments). Style only, not facts.
+
+## 2027-01-02
+- Year-start and "what changes now" headlines lead the news; a date set against a deadline is the hook (new Congress Jan 3, funding expires Mar 19).
+- Politics pieces with a money angle (funding, shutdown risk, spending talks) pair with yield and Fed-hike stories; the everyday angle is borrowing costs and government services.
+- Calm, dated, neutral tone; CNBC front page and search results only (front page truncated), no engagement data (all recent posts show 0 likes/comments). Style only, not facts.
